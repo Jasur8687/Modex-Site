@@ -4,19 +4,19 @@ function selectLanguage(lang) {
 
   const linksByLang = {
     en: {
-      play: 'https://lkpf.pro/e48801',
+      play: 'https://lkmn.cc/2f66',
       guide: 'https://t.me/skript1win_bot'
     },
     ru: {
-      play: 'https://lkpf.pro/e48801',
+      play: 'https://lkmn.cc/2f66',
       guide: 'https://t.me/skript1win_bot'
     },
     tj: {
-      play: 'https://lkpf.pro/e48801',
+      play: 'https://lkmn.cc/2f66',
       guide: 'https://t.me/skript1win_bot'
     },
     uz: {
-      play: 'https://lkpf.pro/e48801',
+      play: 'https://lkmn.cc/2f66',
       guide: 'https://t.me/skript1win_bot'
     },
   };
