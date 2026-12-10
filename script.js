@@ -5,19 +5,19 @@ function selectLanguage(lang) {
   const linksByLang = {
     en: {
       play: 'https://lkmn.cc/2f66',
-      guide: 'https://t.me/skript1win_bot'
+      guide: 'https://t.me/modex_win'
     },
     ru: {
       play: 'https://lkmn.cc/2f66',
-      guide: 'https://t.me/skript1win_bot'
+      guide: 'https://t.me/modex_win'
     },
     tj: {
       play: 'https://lkmn.cc/2f66',
-      guide: 'https://t.me/skript1win_bot'
+      guide: 'https://t.me/modex_win'
     },
     uz: {
       play: 'https://lkmn.cc/2f66',
-      guide: 'https://t.me/skript1win_bot'
+      guide: 'https://t.me/modex_win'
     },
   };
   
